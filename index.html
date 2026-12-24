@@ -531,8 +531,8 @@ async function adminExams() {
   ))) : card('Chưa có đề.'));
 }
 async function callUsers(body) {
-  const {data, error} = await db.functions.invoke('Tao-tai-khoan', {body});
-  if (error) throw new Error('Chưa gọi được hàm "Tao-tai-khoan". Kiểm tra lại bước cài hàm trong Supabase.');
+  const {data, error} = await db.functions.invoke('tao-tai-khoan', {body});
+  if (error) throw new Error('Chưa gọi được hàm "tao-tai-khoan". Kiểm tra lại bước cài hàm trong Supabase.');
   if (data.error) throw new Error(data.error);
 }
 async function adminUsers() {
